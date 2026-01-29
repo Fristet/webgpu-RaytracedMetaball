@@ -71,7 +71,7 @@ export class WebGPURenderer {
         this.hdriTexture = this.hdriLoader.getTexture();
         this.hdriSampler = this.hdriLoader.getSampler();
         
-        const loaded = await this.hdriLoader.load('./src/hdri/metro_noord.webp');
+        const loaded = await this.hdriLoader.load(`${import.meta.env.BASE_URL}hdri/metro_noord.webp`);
         if (loaded) {
             this.hdriTexture = this.hdriLoader.getTexture();
             console.log('HDRI loaded successfully');
